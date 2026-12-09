@@ -1,4 +1,5 @@
 import gradio as gr
+import joblib
 model = joblib.load('model.pkl')
 cv = joblib.load('cv.pkl')
 def predict(headline):
